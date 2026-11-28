@@ -1,38 +1,24 @@
-# 👋 Hi, I'm Hifza Shoaib  
+# 👋 Hi, I'm Hifza Shoaib
 
-🎓 Final Year **BSCS Student** | 🤖 Passionate about **Artificial Intelligence & Computer Vision**  
+🎓 Computer Science Graduate | 📊 Aspiring Data Analyst
 
-I love building projects in AI, Computer Vision, and Python. Currently, I’m exploring different applications of AI and aiming to become a skilled **AI Developer**.  
+I am a Computer Science graduate passionate about Data Analytics and Business Intelligence. I enjoy transforming raw data into meaningful insights through SQL, Power BI, and Excel.
 
----
+I have worked on practical projects involving data cleaning, SQL analysis, data modeling, DAX calculations, and interactive dashboard development.
 
-## 🚀 Skills  
-- Python (OpenCV, MediaPipe)  
-- Artificial Intelligence (AI)  
-- Computer Vision  
-- Machine Learning (ML)  
-- Object Oriented Programming (OOP)  
+## 🚀 Technical Skills
 
----
+- **Power BI:** Interactive Dashboards, DAX, Data Modeling
+- **SQL Server:** Joins, CTEs, Subqueries, Window Functions
+- **Microsoft Excel:** Formulas, Data Cleaning, Pivot Tables
+- **Data Analysis:** Business Reporting, Data Visualization
 
-## 📚 Education  
-**BSCS (Final Semester)**  
-Relevant Courses:  
-- Artificial Intelligence (AI)  
-- Computer Vision  
-- Machine Learning  
-- Python Programming  
-- Object Oriented Programming (OOP)  
+## 📂 Featured Projects
 
----
+- **BrightMart Retail Analytics:** SQL-based retail data cleaning and sales analysis.
+- **Noor Fabrics Finance Analytics:** Financial performance dashboard using Power BI.
+- **Zubair Distribution Network:** SQL data cleaning, reporting, and Power BI dashboards.
 
-## 💻 Projects  
-- 🎵 **Hand Gesture Volume Control**  
-   A Computer Vision project using Python, OpenCV, and MediaPipe to control system volume with hand gestures.  
+## 🎯 Career Goal
 
----
-
-## 📫 Connect with Me  
-- GitHub: [hifza-shoaib](https://github.com/hifza-shoaib)  
-- Email: **hifzaakram564@gmail.com**  
-  
+Aspiring to build a career as a Data Analyst / Power BI Developer and continuously improve my analytical and technical skills.
