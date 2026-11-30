@@ -16,7 +16,6 @@ I have worked on practical projects involving data cleaning, SQL analysis, data 
 ## 📂 Featured Projects
 
 - **BrightMart Retail Analytics:** SQL-based retail data cleaning and sales analysis.
-- **Noor Fabrics Finance Analytics:** Financial performance dashboard using Power BI.
 - **Zubair Distribution Network:** SQL data cleaning, reporting, and Power BI dashboards.
 
 ## 🎯 Career Goal
